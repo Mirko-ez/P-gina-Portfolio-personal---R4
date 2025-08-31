@@ -1,0 +1,10 @@
+.contact-section { text-align:center; padding:40px 20px; }
+.show-form-btn { padding:10px 20px; margin:20px 0; border-radius:6px; border:none; background-color:#007bff; color:white; cursor:pointer; }
+.show-form-btn:hover { background-color:#0056b3; }
+.contact-form { display:flex; flex-direction:column; align-items:center; gap:15px; max-width:400px; margin:0 auto; }
+.contact-form input, .contact-form textarea { width:100%; padding:10px; border-radius:6px; border:1px solid #ccc; }
+.contact-form input.invalid, .contact-form textarea.invalid { border:2px solid red; }
+.contact-form button { padding:10px 20px; border-radius:6px; border:none; background-color:#007bff; color:white; cursor:pointer; }
+.contact-form button:hover { background-color:#0056b3; }
+.error { color:red; font-weight:bold; }
+.success { color:green; font-weight:bold; }
